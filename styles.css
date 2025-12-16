@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+.Scorebug {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column; /* Stack rows vertically */
+    gap: 0px; /* Add spacing between rows */
+}
+
+.row-1 {
+    display: flex;
+    justify-content: center; /* Center the quarter information */
+    align-items: center;
+    padding: 10px;
+    padding-bottom: 0px;;
+    font-size: 18px;
+    font-weight: bold;
+    width: 100;
+}
+
+.team1, .team2 {
+    display: flex;
+    flex-direction: row; /* Align team name and score horizontally */
+    align-items: center; /* Center items vertically */
+    gap: 10px; /* Add spacing between name and score */
+    padding: 5px ;
+    border: 2px solid black;
+}
+.team1-score, .team2-score{
+    border: 2px solid black;
+    padding: 10px;
+    margin: 0px;
+}
+
+.row-2 {
+    display: flex;
+    justify-content: center; /* Center the quarter information */
+    align-items: center;
+    padding: 10px;
+    padding-top: 0px;
+    font-size: 18px;
+    font-weight: bold;
+    width: 100;
+}
+.quarter, .clock, .shot-clock {
+    padding: 5px ;
+    border: 2px solid black;
+}
+.quarter {
+
+}
+.clock {
+    
+}
