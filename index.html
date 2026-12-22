@@ -8,7 +8,11 @@
         <script src="script.js" defer></script>
     </head>
     <body>
-        <div class="Scorebug">
+	<div id="landing">
+		<h2>Enter team abbreviation</h2>
+		<input id="team-input" placeholder="ex. MIN" autofocus>
+	</div>
+        <div class="Scorebug" hidden>
             <div class="row-1">
                 <div class="team1">
                     <div class="team1-name">Team1</div>
@@ -25,9 +29,6 @@
                 </div>
                 <div class="clock">
                     <div class="clock-val">0:00</div>
-                </div>
-                <div class="shot-clock">
-                    <div class="game-clock-val">30</div>
                 </div>
             </div>
         </div>
