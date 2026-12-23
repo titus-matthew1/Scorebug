@@ -9,9 +9,17 @@
     </head>
     <body>
 	<div id="landing">
-		<h2>Enter team abbreviation</h2>
-		<input id="team-input" placeholder="ex. MIN" autofocus>
-	</div>
+    		<button id="close" onclick="window.close()" title="Close"></button>
+    		<button id="settings-button" title="Settings">&#9881;&#xFE0E;</button>
+    		<h1>Scorebug</h1>
+    		<p>Choose a game</p>
+    		<div id="matchups">Loading...</div>
+    		<div id="settings" hidden>
+        		<label>Bug size <input id="size" type="range" min="0.75" max="1.25" step="0.05"></label>
+       			<label>Opacity <input id="opacity" type="range" min="0.4" max="1" step="0.05"></label>
+    </div>
+    <small>Delete to switch games · Esc to quit</small>
+</div>
         <div class="Scorebug" hidden>
             <div class="row-1">
                 <div class="team1">

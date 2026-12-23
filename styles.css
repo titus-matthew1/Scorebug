@@ -1,101 +1,61 @@
-* {
-    margin: 0;
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; overflow: hidden; }
+
+/* Scorebug */
+.Scorebug { display: flex; flex-direction: column; align-items: center; font-size: 18px; font-weight: bold; opacity: 0.7;}
+.row-1, .row-2 { display: flex; -webkit-app-region: drag; }
+.team1, .team2 { display: flex; align-items: center; gap: 10px; padding: 5px; border: 2px solid black; }
+.team1-score, .team2-score { padding: 10px; border: 2px solid black; background: white; color: black; border-radius: 5px; }
+.quarter, .clock { padding: 5px; border: 2px solid black; background: white; }
+.team1-name, .team2-name {text-shadow: -1px -1px 0 black, 1px -1px 0 black, 
+    -1px 1px 0 black, 1px 1px 0 black;}
+
+/* Landing page */
+#landing { position: relative; width: calc(100% - 20px); margin: 10px; padding: 36px 16px 16px;
+    font-family: -apple-system, sans-serif; text-align: center; color: #f5f5f7;
+    background: #1e1e1e; border: 1px solid #3a3a3c; border-radius: 12px; zoom: 1.2; padding-top: 0; }
+#close { position: absolute; top: 12px; left: 12px; width: 12px; height: 12px;
+    background: #ff5f57; border: none; border-radius: 50%; -webkit-app-region: no-drag; }
+#landing h1 { font-size: 35px; line-height: 90px}
+#landing p { font-size: 12px; color: #98989d; margin: 50px 0 24px; 
+    position: absolute; top: 58px; left: 0; width: 100%; margin: 0;}
+#landing small {display: block; margin-top: 10px; font-size: 11px; color: #636366; }
+#matchups { display: flex; flex-direction: column; gap: 16px; max-height: 220px;
+    overflow-y: auto; overflow-x: hidden; padding: 14px; background: #2c2c2e;
+    border-radius: 8px; font-size: 13px; -webkit-app-region: no-drag; }
+#matchups::-webkit-scrollbar { display: none; }
+#matchups::before { content: "Select Game"; font-size: 18px; font-weight: 600; 
+    color: #98989d; } 
+.matchup { flex-shrink: 0; padding: 8px; font: inherit; color: inherit;
+    background: #3a3a3c; border: none; border-radius: 5px; }
+.matchup:hover { background: #0a84ff; }
+
+/* Settings */
+#settings-button { position: absolute; font-size: 25px;
+    color: #98989d; background: none; border: none; -webkit-app-region: no-drag;
+    width: 36px; height: 36px; top: 27px; right: 12px; cursor: pointer; border-radius: 8px; }
+#settings { display: flex; flex-direction: column; gap: 16px; padding: 14px;
+    background: #2c2c2e; border-radius: 8px; font-size: 13px; -webkit-app-region: no-drag; }
+#settings label { display: flex; justify-content: space-between; align-items: center; }
+#settings[hidden], #matchups[hidden] { display: none; }
+
+
+.Scorebug[hidden], #landing[hidden] { display: none; }
+
+.team1, .team2, .quarter, .clock {
+	justify-content: center;
+	text-align: center;
+}
+.team1, .team2 { width: 130px; }
+.quarter, .clock { width: 85px; }
+
+#landing { padding-top: 0; }
+#landing h1 { margin: 0; height: 90px; line-height: 90px; }
+#settings-button {
+    top: 27px;
+    right: 12px;
+    width: 36px;
+    height: 36px;
     padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    padding: 40px;
-}
-
-.Scorebug {
-    max-width: 800px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column; /* Stack rows vertically */
-    gap: 0px; /* Add spacing between rows */
-}
-
-.row-1 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
-    padding-bottom: 0px;;
-    font-size: 18px;
-    font-weight: bold;
-    width: 100;
-}
-
-.team1, .team2 {
-    display: flex;
-    flex-direction: row; /* Align team name and score horizontally */
-    align-items: center; /* Center items vertically */
-    gap: 10px; /* Add spacing between name and score */
-    padding: 5px ;
-    border: 2px solid black;
-}
-.team1-score, .team2-score{
-    border: 2px solid black;
-    padding: 10px;
-    margin: 0px;
-}
-
-.row-2 {
-    display: flex;
-    justify-content: center; /* Center the quarter information */
-    align-items: center;
-    padding: 10px;
-    padding-top: 0px;
-    font-size: 18px;
-    font-weight: bold;
-    width: 100;
-}
-.quarter, .clock, .shot-clock {
-    padding: 5px ;
-    border: 2px solid black;
-}
-.quarter {
-
-}
-.clock {
-    
-}
-
-.team1-score, .team2-score {
-	background-color: white;
-	color: black;
-	border-radius: 5px;
-}
-.Scorebug[hidden] {
-	display: none;
-}
-body { padding: 10px; -webkit-app-region: drag; }
-input { -webkit-app-region: no-drag; }
-.quarter, .clock { background-color: white; }
-
-
-#landing {
-    background-color: white;
-    border: 2px solid black;
-    border-radius: 12px;
-    padding: 30px;
-    text-align: center;
-}
-
-#landing h2 {
-    margin-bottom: 16px;
-    font-size: 22px;
-}
-
-#team-input {
-    font-size: 20px;
-    padding: 10px;
-    width: 200px;
-    text-align: center;
-}
-
-#landing[hidden] {
-    display: none;
+    line-height: 36px;
 }
