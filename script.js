@@ -45,7 +45,7 @@ async function update() {
         setText(".clock-val", "GAME");
     } else {
         setText(".quarter-num", "FINAL");
-        setText(".clock-val", "");
+        setText(".clock-val", "SCORE");
     }
 }
 
